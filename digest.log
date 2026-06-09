@@ -1,4 +1,0 @@
-2026-06-07 09:09:57,056 - INFO - Digest sent successfully!
-2026-06-08 08:42:07,837 - ERROR - Failed to send digest: HTTPSConnectionPool(host='newsapi.org', port=443): Max retries exceeded with url: /v2/everything?q=artificial+intelligence&apiKey=ed2562ca48d54baa8fce7546f7784bdd&pageSize=5&language=en&sortBy=publishedAt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000018D3A6BA710>: Failed to resolve 'newsapi.org' ([Errno 11001] getaddrinfo failed)"))
-2026-06-09 08:15:09,206 - ERROR - Failed to send digest: HTTPSConnectionPool(host='newsapi.org', port=443): Max retries exceeded with url: /v2/everything?q=artificial+intelligence&apiKey=ed2562ca48d54baa8fce7546f7784bdd&pageSize=5&language=en&sortBy=publishedAt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000018D3A6B9E50>: Failed to resolve 'newsapi.org' ([Errno 11001] getaddrinfo failed)"))
-2026-06-09 22:17:44,936 - INFO - Digest sent successfully!

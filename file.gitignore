@@ -1,0 +1,6 @@
+.env
+config_secrets.py
+__pycache__/
+*.pyc
+digest.log
+preview.html
